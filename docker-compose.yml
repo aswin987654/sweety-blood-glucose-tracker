@@ -2,7 +2,6 @@
 services:
   db:
     image: postgres:16-alpine
-    container_name: sweety-postgres
     restart: unless-stopped
     environment:
       POSTGRES_USER: sweety

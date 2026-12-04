@@ -107,8 +107,8 @@ Docker Compose is used to run PostgreSQL locally.
 ### 1. Clone the repository
 
 ```bash
-git clone <https://github.com/aswin987654/sweety-blood-glucose-tracker>
-cd sweety
+git clone https://github.com/aswin987654/sweety-blood-glucose-tracker.git
+cd sweety-blood-glucose-tracker
 ```
 
 ### 2. Start PostgreSQL
@@ -189,7 +189,7 @@ http://localhost:4000/api/health
 Open a second terminal:
 
 ```bash
-cd sweety/client
+cd sweety-blood-glucose-tracker/client
 cp .env.example .env
 npm install
 npm run dev
@@ -358,3 +358,7 @@ The long-term vision for Sweety is to evolve from a personal blood glucose track
 ## License
 
 This project was developed as a Junior Full Stack Developer assignment.
+
+## Demo Video
+
+Watch the project walkthrough: [Sweety – Blood Glucose Tracker](https://www.loom.com/share/c8dd5c8efb88438f8d24f853e69ec7fd)
