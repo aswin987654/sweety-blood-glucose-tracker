@@ -107,7 +107,7 @@ Docker Compose is used to run PostgreSQL locally.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/aswin987654/sweety-blood-glucose-tracker>
 cd sweety
 ```
 
