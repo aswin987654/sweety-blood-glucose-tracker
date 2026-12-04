@@ -47,7 +47,6 @@ export default function ReadingForm({ initial, onSaved, onCancel }) {
         <input
           type="date"
           value={date}
-          max={todayLocal()}
           onChange={(e) => setDate(e.target.value)}
         />
       </label>
