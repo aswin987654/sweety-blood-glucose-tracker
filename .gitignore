@@ -1,6 +1,22 @@
+# Dependencies
 node_modules/
-.env
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build output
 dist/
 coverage/
+
+# Logs
 *.log
+npm-debug.log*
+
+# Operating system
 .DS_Store
+
+# Editor settings
+.vscode/
+.idea/
